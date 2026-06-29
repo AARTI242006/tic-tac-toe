@@ -1,0 +1,31 @@
+# 🎮 Tic Tac Toe
+
+A simple and interactive Tic Tac Toe game built using HTML, CSS, and JavaScript.
+
+## 🚀 Features
+
+- Two-player gameplay
+- Interactive UI
+- Win and draw detection
+- Reset/New Game functionality
+- Responsive design
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## 🎯 How to Play
+
+1. Open the game in your browser.
+2. Player X starts first.
+3. Players take turns clicking on empty cells.
+4. The first player to align three marks horizontally, vertically, or diagonally wins.
+5. If all cells are filled and no player wins, the game ends in a draw.
+
+## 💻 Installation
+
+1. Clone the repository:
+   ```bash
+   
